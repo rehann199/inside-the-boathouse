@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 606" role="img" aria-labelledby="t d">
+  <title id="t">Inside the Boathouse system overview</title>
+  <desc id="d">Layers: Existing interface, Recovered modules, Data layer, Preservation. Connected: Firebase, Build And Test.</desc>
+  <style>
+    text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #eef4f8; }
+    .h { font-size: 26px; font-weight: 700; }
+    .k { font-size: 13px; fill: #4aa3df; letter-spacing: 1.5px; font-weight: 700; }
+    .b { font-size: 17px; font-weight: 600; }
+    .s { font-size: 14px; fill: #b9c8d4; }
+  </style>
+  <rect width="1200" height="606" rx="16" fill="#0b1f33"/>
+  <text x="40" y="52" class="h">Inside the Boathouse: system overview</text>
+  <text x="40" y="78" class="s">Conceptual view. Names describe responsibilities, not production identifiers.</text>
+  <rect x="40" y="110" width="640" height="376" rx="12" fill="#12304d" stroke="#4aa3df" stroke-width="2"/>
+  <text x="60" y="140" class="k">PLATFORM: WEB</text>
+  <rect x="60" y="156" width="600" height="66" rx="8" fill="#0b1f33" stroke="#4aa3df" stroke-opacity="0.5"/>
+  <text x="76" y="183" class="b">Existing interface</text>
+  <text x="76" y="206" class="s">The client&#x27;s React single-page app</text>
+  <rect x="60" y="234" width="600" height="66" rx="8" fill="#0b1f33" stroke="#4aa3df" stroke-opacity="0.5"/>
+  <text x="76" y="261" class="b">Recovered modules</text>
+  <text x="76" y="284" class="s">Domain logic rebuilt as readable code</text>
+  <rect x="60" y="312" width="600" height="66" rx="8" fill="#0b1f33" stroke="#4aa3df" stroke-opacity="0.5"/>
+  <text x="76" y="339" class="b">Data layer</text>
+  <text x="76" y="362" class="s">Authentication and Firestore access</text>
+  <rect x="60" y="390" width="600" height="66" rx="8" fill="#0b1f33" stroke="#4aa3df" stroke-opacity="0.5"/>
+  <text x="76" y="417" class="b">Preservation</text>
+  <text x="76" y="440" class="s">Browser backup of local records</text>
+  <rect x="740" y="110" width="420" height="134" rx="12" fill="#12304d" stroke="#4aa3df" stroke-width="1.5"/>
+  <text x="760" y="140" class="k">FIREBASE</text>
+  <text x="760" y="168" class="s">Authentication</text>
+  <text x="760" y="194" class="s">Firestore</text>
+  <text x="760" y="220" class="s">Security rules</text>
+  <path d="M680 177 H736" stroke="#4aa3df" stroke-width="2"/>
+  <circle cx="736" cy="177" r="4" fill="#4aa3df"/>
+  <rect x="740" y="260" width="420" height="108" rx="12" fill="#12304d" stroke="#4aa3df" stroke-width="1.5"/>
+  <text x="760" y="290" class="k">BUILD AND TEST</text>
+  <text x="760" y="318" class="s">Node build scripts</text>
+  <text x="760" y="344" class="s">Emulator test suite</text>
+  <path d="M680 314 H736" stroke="#4aa3df" stroke-width="2"/>
+  <circle cx="736" cy="314" r="4" fill="#4aa3df"/>
+  <text x="40" y="520" class="k">MAIN FLOW</text>
+  <rect x="40" y="534" width="259" height="50" rx="8" fill="#12304d" stroke="#4aa3df" stroke-opacity="0.7"/>
+  <text x="170" y="565" text-anchor="middle" class="s">Compiled front end</text>
+  <path d="M305 553 l12 6 l-12 6 z" fill="#4aa3df"/>
+  <rect x="327" y="534" width="259" height="50" rx="8" fill="#12304d" stroke="#4aa3df" stroke-opacity="0.7"/>
+  <text x="456" y="565" text-anchor="middle" class="s">Recovered modules</text>
+  <path d="M592 553 l12 6 l-12 6 z" fill="#4aa3df"/>
+  <rect x="614" y="534" width="259" height="50" rx="8" fill="#12304d" stroke="#4aa3df" stroke-opacity="0.7"/>
+  <text x="744" y="565" text-anchor="middle" class="s">Backend integration</text>
+  <path d="M879 553 l12 6 l-12 6 z" fill="#4aa3df"/>
+  <rect x="901" y="534" width="259" height="50" rx="8" fill="#12304d" stroke="#4aa3df" stroke-opacity="0.7"/>
+  <text x="1030" y="565" text-anchor="middle" class="s">Emulator tests</text>
+</svg>
