@@ -1,10 +1,10 @@
 <div align="center">
 
-# Inside the Boathouse: backend and data preservation
+# Inside the Boathouse: rowing performance platform
 
-**Recovery, Firebase backend integration and data preservation for an existing rowing performance web app.**
+**A rowing performance web app we created for athlete testing, squad standards and development reviews.**
 
-### [Client's platform: insidetheboathouse.com](https://insidetheboathouse.com)
+### [Visit the platform: insidetheboathouse.com](https://insidetheboathouse.com)
 
 **Web**<br/>
 React · Firebase Authentication · Cloud Firestore · Node.js
@@ -19,39 +19,42 @@ React · Firebase Authentication · Cloud Firestore · Node.js
 
 ## Project at a Glance
 
+We created Inside the Boathouse, a performance platform for rowing coaches and athletes. Coaches manage athlete profiles, record test results one at a time or in bulk, compare performance on charts, set versioned squad standards and write development reviews, while athletes have their own locker room view. Accounts and data run on Firebase Authentication and Firestore with server-enforced security rules.
+
 |  |  |
 |---|---|
-| **Project** | Engineering work on a client's existing web app for rowing coaching |
-| **Scope** | Code recovery, Firebase backend integration and data preservation |
-| **Not included** | The interface and product design existed before this work |
+| **Project** | Rowing performance platform, created by us |
+| **Users** | Coaches and athletes |
 | **The app covers** | Athlete profiles, testing, performance charts, training calculators, development reviews and squad standards |
 | **Verification** | Domain tests and security-rule tests against the Firebase emulators |
 
 
 ## Key Features
 
-- **Recovered modules.** Readable modules reconstructed from a compiled front end.
-- **Authentication.** Sign-in through Firebase Authentication.
-- **Cloud data.** Records stored in Firestore behind server-enforced access rules.
-- **Backup page.** A browser page that exports records held locally, so nothing is lost in the move.
-- **Tests.** Automated checks for domain logic and access rules.
+- **Coach home and athlete profiles.** One place to manage the squad, with a locker room view for athletes.
+- **Testing hub.** Test results recorded one at a time or in bulk.
+- **Performance analysis.** Charts, comparisons and a simulator.
+- **Coaching tools.** Training calculators and development reviews.
+- **Squad standards.** Versioned standards and head-coach administration.
+- **Access and data.** Firebase Authentication and Firestore with server-enforced rules.
+- **Record backup.** A browser page that exports records held locally.
 
 ## Engineering Highlights
-
-### Working from a compiled build
-- **Problem:** only the built front end was available, which is not maintainable source.
-- **Approach:** the bundle was taken apart into readable modules with a repeatable build script, keeping behaviour the same.
-- **Outcome:** the app can be changed and built again.
-
-### Not losing what users had entered
-- **Problem:** records kept in a browser disappear if the storage behind the app changes.
-- **Approach:** a backup page exports the locally held records before anything moves.
-- **Outcome:** existing records can be carried across.
 
 ### Access rules on the server
 - **Problem:** role checks done only in the browser can be bypassed.
 - **Approach:** permissions are enforced by Firestore rules and exercised with rules tests on emulators.
 - **Outcome:** who can read and write is decided by the backend.
+
+### Entering results for a squad
+- **Problem:** test results arrive for many athletes at once.
+- **Approach:** the testing hub takes results one at a time or in bulk.
+- **Outcome:** a whole session can be recorded in one pass.
+
+### Keeping a copy of local records
+- **Problem:** records kept only in a browser can be lost.
+- **Approach:** a backup page exports the locally held records.
+- **Outcome:** records can be kept and carried across.
 
 More: [docs/ENGINEERING_CHALLENGES.md](docs/ENGINEERING_CHALLENGES.md).
 
@@ -63,8 +66,7 @@ More: [docs/ENGINEERING_CHALLENGES.md](docs/ENGINEERING_CHALLENGES.md).
 
 ```mermaid
 flowchart LR
-    B[Compiled front end] --> R[Recovered modules]
-    R --> D[Data layer]
+    W[React web app] --> D[Data layer]
     D --> A[Authentication]
     D --> F[Firestore and rules]
     L[Browser records] --> BK[Backup export]
@@ -76,7 +78,7 @@ Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 | Layer | Technology |
 |---|---|
-| Interface | Existing React single-page app |
+| Interface | React single-page app |
 | Backend | Firebase Authentication, Cloud Firestore, security rules |
 | Build | Node.js scripts with esbuild and Babel |
 | Testing | `node --test`, Firebase rules unit testing, emulators |

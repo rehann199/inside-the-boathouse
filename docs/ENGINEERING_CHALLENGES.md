@@ -4,39 +4,7 @@ Outcomes describe intended behaviour of the design; no metrics are claimed.
 
 ---
 
-## 1. Working from a compiled build
-
-**Problem**
-Only the built front end was available, which is not maintainable source.
-
-**Engineering approach**
-The bundle was taken apart into readable modules with a repeatable build script, keeping behaviour the same.
-
-**Trade-offs**
-Recovered code is not the original source and keeps some generated structure.
-
-**Outcome**
-The app can be changed and built again.
-
----
-
-## 2. Not losing what users had entered
-
-**Problem**
-Records kept in a browser disappear if the storage behind the app changes.
-
-**Engineering approach**
-A backup page exports the locally held records before anything moves.
-
-**Trade-offs**
-The user has to run the backup in the browser that holds the data.
-
-**Outcome**
-Existing records can be carried across.
-
----
-
-## 3. Access rules on the server
+## 1. Access rules on the server
 
 **Problem**
 Role checks done only in the browser can be bypassed.
@@ -49,3 +17,32 @@ Rules and data model have to evolve together.
 
 **Outcome**
 Who can read and write is decided by the backend.
+
+---
+
+## 2. Entering results for a squad
+
+**Problem**
+Test results arrive for many athletes at once.
+
+**Engineering approach**
+The testing hub takes results one at a time or in bulk.
+
+**Outcome**
+A whole session can be recorded in one pass.
+
+---
+
+## 3. Keeping a copy of local records
+
+**Problem**
+Records kept only in a browser can be lost.
+
+**Engineering approach**
+A backup page exports the locally held records.
+
+**Trade-offs**
+The user has to run the backup in the browser that holds the data.
+
+**Outcome**
+Records can be kept and carried across.

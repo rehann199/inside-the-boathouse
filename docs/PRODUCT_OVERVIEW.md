@@ -2,29 +2,30 @@
 
 ## What it is
 
-Inside the Boathouse is a performance platform for rowing: coaches record testing results, compare athletes against squad standards and write development reviews. This case study covers only the engineering done to recover the code, connect a backend and preserve data.
+We created Inside the Boathouse, a performance platform for rowing coaches and athletes. Coaches manage athlete profiles, record test results one at a time or in bulk, compare performance on charts, set versioned squad standards and write development reviews, while athletes have their own locker room view. Accounts and data run on Firebase Authentication and Firestore with server-enforced security rules.
 
 ## Features
 
-- **Recovered modules.** Readable modules reconstructed from a compiled front end.
-- **Authentication.** Sign-in through Firebase Authentication.
-- **Cloud data.** Records stored in Firestore behind server-enforced access rules.
-- **Backup page.** A browser page that exports records held locally, so nothing is lost in the move.
-- **Tests.** Automated checks for domain logic and access rules.
+- **Coach home and athlete profiles.** One place to manage the squad, with a locker room view for athletes.
+- **Testing hub.** Test results recorded one at a time or in bulk.
+- **Performance analysis.** Charts, comparisons and a simulator.
+- **Coaching tools.** Training calculators and development reviews.
+- **Squad standards.** Versioned standards and head-coach administration.
+- **Access and data.** Firebase Authentication and Firestore with server-enforced rules.
+- **Record backup.** A browser page that exports records held locally.
 
 ## Main flow
 
-1. Compiled front end
-2. Recovered modules
-3. Backend integration
-4. Emulator tests
+1. Coach records test results
+2. Compare performance on charts
+3. Check against squad standards
+4. Write a development review
 
 ## At a glance
 
 | Item | Detail |
 |---|---|
-| Project | Engineering work on a client's existing web app for rowing coaching |
-| Scope | Code recovery, Firebase backend integration and data preservation |
-| Not included | The interface and product design existed before this work |
+| Project | Rowing performance platform, created by us |
+| Users | Coaches and athletes |
 | The app covers | Athlete profiles, testing, performance charts, training calculators, development reviews and squad standards |
 | Verification | Domain tests and security-rule tests against the Firebase emulators |

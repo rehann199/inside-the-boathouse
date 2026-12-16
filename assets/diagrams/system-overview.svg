@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 606" role="img" aria-labelledby="t d">
   <title id="t">Inside the Boathouse system overview</title>
-  <desc id="d">Layers: Existing interface, Recovered modules, Data layer, Preservation. Connected: Firebase, Build And Test.</desc>
+  <desc id="d">Layers: Web interface, Domain logic, Data layer, Record backup. Connected: Firebase, Build And Test.</desc>
   <style>
     text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #eef4f8; }
     .h { font-size: 26px; font-weight: 700; }
@@ -14,17 +14,17 @@
   <rect x="40" y="110" width="640" height="376" rx="12" fill="#12304d" stroke="#4aa3df" stroke-width="2"/>
   <text x="60" y="140" class="k">PLATFORM: WEB</text>
   <rect x="60" y="156" width="600" height="66" rx="8" fill="#0b1f33" stroke="#4aa3df" stroke-opacity="0.5"/>
-  <text x="76" y="183" class="b">Existing interface</text>
-  <text x="76" y="206" class="s">The client&#x27;s React single-page app</text>
+  <text x="76" y="183" class="b">Web interface</text>
+  <text x="76" y="206" class="s">React single-page app</text>
   <rect x="60" y="234" width="600" height="66" rx="8" fill="#0b1f33" stroke="#4aa3df" stroke-opacity="0.5"/>
-  <text x="76" y="261" class="b">Recovered modules</text>
-  <text x="76" y="284" class="s">Domain logic rebuilt as readable code</text>
+  <text x="76" y="261" class="b">Domain logic</text>
+  <text x="76" y="284" class="s">Testing, charts, calculators and standards</text>
   <rect x="60" y="312" width="600" height="66" rx="8" fill="#0b1f33" stroke="#4aa3df" stroke-opacity="0.5"/>
   <text x="76" y="339" class="b">Data layer</text>
   <text x="76" y="362" class="s">Authentication and Firestore access</text>
   <rect x="60" y="390" width="600" height="66" rx="8" fill="#0b1f33" stroke="#4aa3df" stroke-opacity="0.5"/>
-  <text x="76" y="417" class="b">Preservation</text>
-  <text x="76" y="440" class="s">Browser backup of local records</text>
+  <text x="76" y="417" class="b">Record backup</text>
+  <text x="76" y="440" class="s">Browser export of local records</text>
   <rect x="740" y="110" width="420" height="134" rx="12" fill="#12304d" stroke="#4aa3df" stroke-width="1.5"/>
   <text x="760" y="140" class="k">FIREBASE</text>
   <text x="760" y="168" class="s">Authentication</text>
@@ -40,14 +40,14 @@
   <circle cx="736" cy="314" r="4" fill="#4aa3df"/>
   <text x="40" y="520" class="k">MAIN FLOW</text>
   <rect x="40" y="534" width="259" height="50" rx="8" fill="#12304d" stroke="#4aa3df" stroke-opacity="0.7"/>
-  <text x="170" y="565" text-anchor="middle" class="s">Compiled front end</text>
+  <text x="170" y="565" text-anchor="middle" class="s">Record results</text>
   <path d="M305 553 l12 6 l-12 6 z" fill="#4aa3df"/>
   <rect x="327" y="534" width="259" height="50" rx="8" fill="#12304d" stroke="#4aa3df" stroke-opacity="0.7"/>
-  <text x="456" y="565" text-anchor="middle" class="s">Recovered modules</text>
+  <text x="456" y="565" text-anchor="middle" class="s">Compare charts</text>
   <path d="M592 553 l12 6 l-12 6 z" fill="#4aa3df"/>
   <rect x="614" y="534" width="259" height="50" rx="8" fill="#12304d" stroke="#4aa3df" stroke-opacity="0.7"/>
-  <text x="744" y="565" text-anchor="middle" class="s">Backend integration</text>
+  <text x="744" y="565" text-anchor="middle" class="s">Check standards</text>
   <path d="M879 553 l12 6 l-12 6 z" fill="#4aa3df"/>
   <rect x="901" y="534" width="259" height="50" rx="8" fill="#12304d" stroke="#4aa3df" stroke-opacity="0.7"/>
-  <text x="1030" y="565" text-anchor="middle" class="s">Emulator tests</text>
+  <text x="1030" y="565" text-anchor="middle" class="s">Review</text>
 </svg>

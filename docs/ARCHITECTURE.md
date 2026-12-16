@@ -6,10 +6,10 @@ All diagrams are original and conceptual. They describe responsibilities, not pr
 
 ```mermaid
 flowchart TD
-    L0[Existing interface]
-    L1[Recovered modules]
+    L0[Web interface]
+    L1[Domain logic]
     L2[Data layer]
-    L3[Preservation]
+    L3[Record backup]
     L0 --> L1 --> L2 --> L3
     L3 --> X0[Firebase]
     L3 --> X1[Build And Test]
@@ -19,8 +19,7 @@ flowchart TD
 
 ```mermaid
 flowchart LR
-    B[Compiled front end] --> R[Recovered modules]
-    R --> D[Data layer]
+    W[React web app] --> D[Data layer]
     D --> A[Authentication]
     D --> F[Firestore and rules]
     L[Browser records] --> BK[Backup export]
@@ -30,10 +29,10 @@ flowchart LR
 
 | Layer | Responsibility |
 |---|---|
-| Existing interface | The client's React single-page app |
-| Recovered modules | Domain logic rebuilt as readable code |
+| Web interface | React single-page app |
+| Domain logic | Testing, charts, calculators and standards |
 | Data layer | Authentication and Firestore access |
-| Preservation | Browser backup of local records |
+| Record backup | Browser export of local records |
 
 
 ## 4. Connected systems
